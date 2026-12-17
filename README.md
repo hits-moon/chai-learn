@@ -1,5 +1,5 @@
 # ChaiLearn
-
+Learning GitHub Actions and CI/CD.
 A small learning platform — browse courses, read lessons, and track your
 progress. It is the reference application for a DevOps deployment course, so the
 codebase is deliberately simple and the focus is on running it well.
